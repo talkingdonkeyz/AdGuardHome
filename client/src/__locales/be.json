@@ -622,6 +622,7 @@
   "schedule_current_timezone": "Бягучы гадзінны пояс: {{value}}",
   "schedule_desc": "Усталюйце перыяды бяздзейнасці для заблакаваных сэрвісаў",
   "schedule_edit": "Рэдагаваць расклад",
+  "schedule_edit_for": "Рэдагаваць расклад {{service}}",
   "schedule_from": "З",
   "schedule_invalid_select": "Час пачатку павінен быць перад часам заканчэння",
   "schedule_modal_description": "Гэты расклад заменіць усе існуючыя расклады на той жа дзень тыдня.",

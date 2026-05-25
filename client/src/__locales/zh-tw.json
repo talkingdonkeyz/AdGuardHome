@@ -628,6 +628,7 @@
   "schedule_current_timezone": "當前時區：{{value}}",
   "schedule_desc": "設定封鎖服務的無活動期間",
   "schedule_edit": "編輯排程",
+  "schedule_edit_for": "編輯 {{service}} 排程",
   "schedule_from": "從",
   "schedule_invalid_select": "開始時間必須早於結束時間",
   "schedule_modal_description": "此排程將取代相同星期中的任何現有排程。",

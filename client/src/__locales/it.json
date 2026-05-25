@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Fuso orario attuale: {{value}}",
   "schedule_desc": "Impostare periodi di inattività per i servizi bloccati",
   "schedule_edit": "Modificare programma",
+  "schedule_edit_for": "Modificare programma di {{service}}",
   "schedule_from": "Dal",
   "schedule_invalid_select": "L'ora di inizio deve essere precedente all'ora di fine",
   "schedule_modal_description": "Questo pianificazione sostituirà tutti gli orari esistenti per lo stesso giorno della settimana.",

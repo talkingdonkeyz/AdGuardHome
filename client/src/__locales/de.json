@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Aktuelle Zeitzone: {{value}}",
   "schedule_desc": "Inaktivitätszeiträume für blockierte Dienste festlegen",
   "schedule_edit": "Zeitplan bearbeiten",
+  "schedule_edit_for": "Zeitplan für {{service}} bearbeiten",
   "schedule_from": "Von",
   "schedule_invalid_select": "Die Startzeit muss vor der Endzeit liegen",
   "schedule_modal_description": "Dieser Zeitplan wird alle bestehenden Zeitpläne für denselben Wochentag ersetzen.",

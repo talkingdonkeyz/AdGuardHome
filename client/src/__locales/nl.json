@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Huidige tijdzone: {{value}}",
   "schedule_desc": "Inactiviteitsperioden instellen voor geblokkeerde services",
   "schedule_edit": "Schema bewerken",
+  "schedule_edit_for": "Schema voor {{service}} bewerken",
   "schedule_from": "Van",
   "schedule_invalid_select": "Begintijd moet vóór eindtijd liggen",
   "schedule_modal_description": "Dit schema vervangt alle bestaande schema's voor dezelfde dag van de week.",

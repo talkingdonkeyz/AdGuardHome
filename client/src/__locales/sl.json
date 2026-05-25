@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Trenutni časovni pas: {{value}}",
   "schedule_desc": "Nastavite obdobja nedejavnosti onemogočenih storitev",
   "schedule_edit": "Uredi rokovnik",
+  "schedule_edit_for": "Uredi urnik za {{service}}",
   "schedule_from": "Od",
   "schedule_invalid_select": "Začetni čas mora biti pred končnim časom",
   "schedule_modal_description": "Ta rokovnik bo nadomestil vse obstoječe rokovnike za isti dan v tednu.",

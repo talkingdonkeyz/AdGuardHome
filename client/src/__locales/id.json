@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Zona waktu saat ini: {{value}}",
   "schedule_desc": "Tetapkan periode tidak aktif untuk layanan yang diblokir",
   "schedule_edit": "Edit jadwal",
+  "schedule_edit_for": "Edit jadwal {{service}}",
   "schedule_from": "Dari",
   "schedule_invalid_select": "Waktu mulai harus sebelum waktu akhir",
   "schedule_modal_description": "Jadwal ini akan menggantikan jadwal sekarang untuk hari yang sama.",

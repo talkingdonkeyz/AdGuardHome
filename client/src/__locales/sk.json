@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Aktuálne časové pásmo: {{value}}",
   "schedule_desc": "Nastavenie doby nečinnosti pre blokované služby",
   "schedule_edit": "Upraviť časový plán",
+  "schedule_edit_for": "Upraviť časový plán pre {{service}}",
   "schedule_from": "Od",
   "schedule_invalid_select": "Čas začiatku musí byť pred časom ukončenia",
   "schedule_modal_description": "Tento plán nahradí všetky existujúce plány na rovnaký deň v týždni.",

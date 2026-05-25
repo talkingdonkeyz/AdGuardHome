@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Fuseau horaire actuel : {{value}}",
   "schedule_desc": "Définissez les périodes d'inactivité pour les services bloqués",
   "schedule_edit": "Modifier l'horaire",
+  "schedule_edit_for": "Modifier l'horaire de {{service}}",
   "schedule_from": "Du",
   "schedule_invalid_select": "Le temps du début doit précéder le temps de la fin",
   "schedule_modal_description": "Cet horaire remplacera tout autre planning existant pour le même jour de la semaine.",

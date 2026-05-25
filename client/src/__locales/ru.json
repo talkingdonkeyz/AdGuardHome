@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Текущий часовой пояс: {{value}}",
   "schedule_desc": "Установка периодов паузы блокировки сервисов",
   "schedule_edit": "Изменить расписание",
+  "schedule_edit_for": "Изменить расписание {{service}}",
   "schedule_from": "С",
   "schedule_invalid_select": "Время начала должно быть до времени окончания",
   "schedule_modal_description": "Это расписание заменит все существующие расписания для того же дня недели.",

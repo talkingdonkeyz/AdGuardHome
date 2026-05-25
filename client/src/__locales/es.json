@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Zona horaria actual: {{value}}",
   "schedule_desc": "Establecer periodos de inactividad para servicios bloqueados",
   "schedule_edit": "Editar horario",
+  "schedule_edit_for": "Editar horario de {{service}}",
   "schedule_from": "De",
   "schedule_invalid_select": "El tiempo de inicio debe de ir antes del tiempo de finalización",
   "schedule_modal_description": "Este horario sustituirá cualquier horario existente para el mismo día de la semana.",

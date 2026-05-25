@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Aktuell tidszon: {{value}}",
   "schedule_desc": "Ange inaktivitetsperioder för blockerade tjänster",
   "schedule_edit": "Redigera schema",
+  "schedule_edit_for": "Redigera schema för {{service}}",
   "schedule_from": "Från",
   "schedule_invalid_select": "Starttid måste vara före sluttid",
   "schedule_modal_description": "Detta schema ersätter alla befintliga scheman för samma veckodag.",

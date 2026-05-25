@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Fuso horário atual: {{value}}",
   "schedule_desc": "Define períodos de inatividade para serviços bloqueados",
   "schedule_edit": "Editar agendamento",
+  "schedule_edit_for": "Editar agendamento de {{service}}",
   "schedule_from": "De",
   "schedule_invalid_select": "O horário de início deve ser antes do horário de término",
   "schedule_modal_description": "Este agendamento substituirá qualquer agendamento existente para o mesmo dia da semana.",

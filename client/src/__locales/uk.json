@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Поточний часовий пояс: {{value}}",
   "schedule_desc": "Установка періодів паузи блокування сервісів",
   "schedule_edit": "Редагувати розклад",
+  "schedule_edit_for": "Редагувати розклад {{service}}",
   "schedule_from": "З",
   "schedule_invalid_select": "Час початку має бути завчасно закінчення",
   "schedule_modal_description": "Цей розклад замінить усі наявні розклади на той самий день тижня.",

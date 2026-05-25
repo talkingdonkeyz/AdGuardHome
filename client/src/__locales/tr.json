@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Mevcut saat dilimi: {{value}}",
   "schedule_desc": "Engellenen hizmetler için duraklatma zamanı ayarlayın",
   "schedule_edit": "Planı düzenle",
+  "schedule_edit_for": "{{service}} planını düzenle",
   "schedule_from": "Başlangıç",
   "schedule_invalid_select": "Başlangıç zamanı, bitiş zamanından önce olmalıdır",
   "schedule_modal_description": "Bu plan, haftanın aynı günü için mevcut planların yerini alır.",

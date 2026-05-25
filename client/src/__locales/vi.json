@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Múi giờ hiện tại: {{value}}",
   "schedule_desc": "Đặt khoảng thời gian không hoạt động cho các dịch vụ bị chặn",
   "schedule_edit": "Chỉnh sửa lịch trình",
+  "schedule_edit_for": "Chỉnh sửa lịch trình {{service}}",
   "schedule_from": "Từ",
   "schedule_invalid_select": "Thời gian bắt đầu phải trước thời gian kết thúc",
   "schedule_modal_description": "Lịch trình này sẽ thay thế mọi lịch trình hiện có cho cùng một ngày trong tuần.",

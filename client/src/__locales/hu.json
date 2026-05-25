@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Jelenlegi időzóna: {{value}}",
   "schedule_desc": "Inaktivitási időszakok beállítása a blokkolt szolgáltatásokhoz",
   "schedule_edit": "Ütemezés szerkesztése",
+  "schedule_edit_for": "{{service}} ütemezésének szerkesztése",
   "schedule_from": "Ettől:",
   "schedule_invalid_select": "A kezdési időpontnak a befejezési időpont előtt kell lennie",
   "schedule_modal_description": "Ez az ütemezés felváltja a hét ugyanazon napjára vonatkozó meglévő ütemezéseket.",

@@ -628,6 +628,7 @@
   "schedule_current_timezone": "เขตเวลาปัจจุบัน: {{value}}",
   "schedule_desc": "ตั้งค่าระยะเวลาที่ไม่มีกิจกรรมสำหรับบริการที่ถูกบล็อค",
   "schedule_edit": "แก้ไขตารางเวลา",
+  "schedule_edit_for": "แก้ไขตารางเวลาของ {{service}}",
   "schedule_from": "จาก",
   "schedule_invalid_select": "เวลาเริ่มต้นต้องอยู่ก่อนเวลาสิ้นสุด",
   "schedule_modal_description": "ตารางนี้จะมาแทนที่ตารางที่มีอยู่สำหรับวันเดียวกันของสัปดาห์",

@@ -628,6 +628,7 @@
   "schedule_current_timezone": "منطقه زمانی فعلی: {{value}}",
   "schedule_desc": "دوره های عدم فعالیت را برای سرویس های مسدود شده تنظیم کنید",
   "schedule_edit": "ویرایش برنامه",
+  "schedule_edit_for": "ویرایش برنامه {{service}}",
   "schedule_from": "از",
   "schedule_invalid_select": "زمان شروع باید قبل از زمان پایان باشد",
   "schedule_modal_description": "این برنامه جایگزین برنامه‌های موجود برای همان روز هفته خواهد شد.",

@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Aktualna strefa czasowa: {{value}}",
   "schedule_desc": "Ustawianie okresów bezczynności dla zablokowanych serwisów",
   "schedule_edit": "Edytuj harmonogram",
+  "schedule_edit_for": "Edytuj harmonogram {{service}}",
   "schedule_from": "Od",
   "schedule_invalid_select": "Czas rozpoczęcia musi być przed czasem zakończenia",
   "schedule_modal_description": "Ten harmonogram zastąpi wszystkie istniejące harmonogramy na ten sam dzień tygodnia.",

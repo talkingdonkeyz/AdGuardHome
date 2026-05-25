@@ -628,6 +628,7 @@
   "schedule_current_timezone": "現在のタイムゾーン: {{value}}",
   "schedule_desc": "ブロックされたサービスの非アクティブ期間を設定できます。",
   "schedule_edit": "スケジュールを編集する",
+  "schedule_edit_for": "{{service}} のスケジュールを編集する",
   "schedule_from": "開始時間",
   "schedule_invalid_select": "開始時間は終了時間より前である必要があります",
   "schedule_modal_description": "※このスケジュールは、同じ曜日に対する既存スケジュールがある場合、すべて置き換えます。",

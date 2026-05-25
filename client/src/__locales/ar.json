@@ -628,6 +628,7 @@
   "schedule_current_timezone": "المنطقة الزمنية الحالية: {{value}}",
   "schedule_desc": "تعيين فترات عدم النشاط للخدمات المحظورة",
   "schedule_edit": "تحرير الجدول الزمني",
+  "schedule_edit_for": "تحرير جدول {{service}}",
   "schedule_from": "من",
   "schedule_invalid_select": "يجب أن يكون وقت البَدْء قبل وقت الانتهاء",
   "schedule_modal_description": "سيحل هذا الجدول الزمني محل أي جداول موجودة لنفس اليوم من الأسبوع.",

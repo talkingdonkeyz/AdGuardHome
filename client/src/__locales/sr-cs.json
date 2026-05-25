@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Trenutna vremenska zona: {{value}}",
   "schedule_desc": "Podešavanje perioda neaktivnosti za blokirane usluge",
   "schedule_edit": "Uredi raspored",
+  "schedule_edit_for": "Uredi raspored za {{service}}",
   "schedule_from": "Od",
   "schedule_invalid_select": "Vreme početka mora biti pre vremena završetka",
   "schedule_modal_description": "Ovaj raspored će zameniti sve postojeće rasporede za isti dan u sedmici.",

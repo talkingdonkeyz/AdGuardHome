@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Current time zone: {{value}}",
   "schedule_desc": "Set inactivity periods for blocked services",
   "schedule_edit": "Edit schedule",
+  "schedule_edit_for": "Edit {{service}} schedule",
   "schedule_from": "From",
   "schedule_invalid_select": "Start time must be before end time",
   "schedule_modal_description": "This schedule will replace any existing schedules for the same day of the week.",

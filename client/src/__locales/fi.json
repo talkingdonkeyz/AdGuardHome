@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Nykyinen aikavyöhyke: {{value}}",
   "schedule_desc": "Aseta estettujen palveluiden käyttämättömyysjaksot",
   "schedule_edit": "Muokkaa ajoitus",
+  "schedule_edit_for": "Muokkaa palvelun {{service}} ajoitusta",
   "schedule_from": "Alkaen",
   "schedule_invalid_select": "Aloitusaika on oltava ennen lopetusaikaa",
   "schedule_modal_description": "Tämä ajoitus korvaa kaikki nykyiset kyseisen viikonpäivän ajoitukset.",

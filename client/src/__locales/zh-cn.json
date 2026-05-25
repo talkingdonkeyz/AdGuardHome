@@ -628,6 +628,7 @@
   "schedule_current_timezone": "当前时区：{{value}}",
   "schedule_desc": "安排暂停拦截服务的时间段",
   "schedule_edit": "编辑时间表",
+  "schedule_edit_for": "编辑 {{service}} 时间表",
   "schedule_from": "从",
   "schedule_invalid_select": "开始时间必须在结束时间之前",
   "schedule_modal_description": "本时间表将要替换现有同一天内所有时间表。",

@@ -621,6 +621,7 @@
   "schedule_current_timezone": "වත්මන් වේලා කලාපය: {{value}}",
   "schedule_desc": "අවහිර සේවා සඳහා අක්‍රිය කාල සීමා සකසන්න",
   "schedule_edit": "කාලසටහන සංස්කරණය කරන්න",
+  "schedule_edit_for": "{{service}} කාලසටහන සංස්කරණය කරන්න",
   "schedule_from": "සිට",
   "schedule_invalid_select": "ආරම්භක වේලාව අවසන් වේලාවට කලින් විය යුතුය",
   "schedule_modal_description": "මෙම කාලසටහන සතියේ එකම දිනය සඳහා පවතින කාලසටහන් ප්‍රතිස්ථාපනය කරයි.",

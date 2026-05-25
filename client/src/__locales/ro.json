@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Fus orar curent: {{value}}",
   "schedule_desc": "Setați perioade de inactivitate pentru serviciile blocate",
   "schedule_edit": "Editare program",
+  "schedule_edit_for": "Editare program pentru {{service}}",
   "schedule_from": "De",
   "schedule_invalid_select": "Ora de început trebuie să fie înaintea orei de sfârșit",
   "schedule_modal_description": "Acest program va înlocui orice program existent pentru aceeași zi a săptămânii.",

@@ -628,6 +628,7 @@
   "schedule_current_timezone": "Текуща часова зона: {{value}}",
   "schedule_desc": "Настройте периодите на неактивност за блокираните услуги",
   "schedule_edit": "Редактиране на график",
+  "schedule_edit_for": "Редактиране на графика на {{service}}",
   "schedule_from": "От",
   "schedule_invalid_select": "Времето за начало трябва да е преди времето за край",
   "schedule_modal_description": "Този график ще замени всички съществуващи графици за същия ден от седмицата.",
