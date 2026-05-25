@@ -86,6 +86,13 @@
     display: flex;
     align-items: center;
     gap: 16px;
+    margin-bottom: 8px;
+}
+
+.schedule__day-ranges {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
 }
 
 .schedule__time-select {
@@ -131,4 +138,23 @@
     margin-right: 8px;
     color: #495057;
     flex-shrink: 0;
+}
+
+.service__schedule-btn {
+    background: transparent;
+    border: 0;
+    padding: 4px;
+    margin-left: 6px;
+    color: #495057;
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.service__schedule-btn:hover {
+    opacity: 1;
+}
+
+.service__schedule-btn--active {
+    color: var(--btn-success-bgcolor);
+    opacity: 1;
 }

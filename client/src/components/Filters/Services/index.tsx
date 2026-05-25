@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useDispatch, useSelector } from 'react-redux';
@@ -11,6 +11,8 @@ import { getBlockedServices, getAllBlockedServices, updateBlockedServices } from
 import PageTitle from '../../ui/PageTitle';
 
 import { ScheduleForm } from './ScheduleForm';
+import { OverrideScheduleModal } from './OverrideScheduleModal';
+import type { Schedule } from './OverrideScheduleModal';
 import { RootState } from '../../../initialState';
 
 const getInitialDataForServices = (initial: any) =>
@@ -30,6 +32,8 @@ const Services = () => {
 
     const services = useSelector((state: RootState) => state.services);
 
+    const [overrideServiceId, setOverrideServiceId] = useState<string | null>(null);
+
     useEffect(() => {
         dispatch(getBlockedServices());
         dispatch(getAllBlockedServices());
@@ -48,6 +52,7 @@ const Services = () => {
             updateBlockedServices({
                 ids: blocked_services,
                 schedule: services.list.schedule,
+                overrides: services.list.overrides,
             }),
         );
     };
@@ -57,8 +62,51 @@ const Services = () => {
             updateBlockedServices({
                 ids: services.list.ids,
                 schedule: values,
+                overrides: services.list.overrides,
             }),
         );
+    };
+
+    const openOverride = (serviceId: string) => {
+        setOverrideServiceId(serviceId);
+    };
+
+    const closeOverride = () => {
+        setOverrideServiceId(null);
+    };
+
+    const saveOverride = (schedule: Schedule) => {
+        if (overrideServiceId == null) {
+            return;
+        }
+        const nextOverrides: Record<string, Schedule> = { ...(services.list.overrides || {}) };
+        nextOverrides[overrideServiceId] = schedule;
+
+        dispatch(
+            updateBlockedServices({
+                ids: services.list.ids,
+                schedule: services.list.schedule,
+                overrides: nextOverrides,
+            }),
+        );
+        closeOverride();
+    };
+
+    const resetOverride = () => {
+        if (overrideServiceId == null) {
+            return;
+        }
+        const nextOverrides: Record<string, Schedule> = { ...(services.list.overrides || {}) };
+        delete nextOverrides[overrideServiceId];
+
+        dispatch(
+            updateBlockedServices({
+                ids: services.list.ids,
+                schedule: services.list.schedule,
+                overrides: nextOverrides,
+            }),
+        );
+        closeOverride();
     };
 
     const initialValues = getInitialDataForServices(services.list.ids);
@@ -66,6 +114,13 @@ const Services = () => {
     if (!initialValues) {
         return null;
     }
+
+    const overrideService =
+        overrideServiceId != null
+            ? services.allServices?.find((s: any) => s.id === overrideServiceId)
+            : undefined;
+    const overrideExists =
+        overrideServiceId != null && !!services.list.overrides?.[overrideServiceId];
 
     return (
         <>
@@ -79,6 +134,8 @@ const Services = () => {
                         serviceGroups={services.allGroups}
                         processing={services.processing}
                         processingSet={services.processingSet}
+                        overrides={services.list.overrides}
+                        onEditServiceSchedule={openOverride}
                         onSubmit={handleSubmit}
                     />
                 </div>
@@ -91,6 +148,19 @@ const Services = () => {
             >
                 <ScheduleForm schedule={services.list.schedule} onScheduleSubmit={handleScheduleSubmit} />
             </Card>
+
+            {overrideServiceId != null && (
+                <OverrideScheduleModal
+                    serviceId={overrideServiceId}
+                    serviceName={overrideService?.name}
+                    globalSchedule={services.list.schedule}
+                    existingOverride={services.list.overrides?.[overrideServiceId]}
+                    overrideExists={overrideExists}
+                    onClose={closeOverride}
+                    onReset={resetOverride}
+                    onSave={saveOverride}
+                />
+            )}
         </>
     );
 };

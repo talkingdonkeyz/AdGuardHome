@@ -8,10 +8,28 @@ type Props = ControllerRenderProps<FieldValues> & {
     className?: string;
     icon?: string;
     error?: string;
+    onScheduleEdit?: () => void;
+    hasOverride?: boolean;
 };
 
 export const ServiceField = React.forwardRef<HTMLInputElement, Props>(
-    ({ name, value, onChange, onBlur, placeholder, disabled, className, icon, error, ...rest }, ref) => (
+    (
+        {
+            name,
+            value,
+            onChange,
+            onBlur,
+            placeholder,
+            disabled,
+            className,
+            icon,
+            error,
+            onScheduleEdit,
+            hasOverride,
+            ...rest
+        },
+        ref,
+    ) => (
         <>
             <label className={cn('service custom-switch', className)}>
                 <input
@@ -25,6 +43,23 @@ export const ServiceField = React.forwardRef<HTMLInputElement, Props>(
                     disabled={disabled}
                     {...rest}
                 />
+
+                {onScheduleEdit && (
+                    <button
+                        type="button"
+                        className={cn('service__schedule-btn', { 'service__schedule-btn--active': hasOverride })}
+                        title="Edit schedule for this service"
+                        disabled={disabled}
+                        onClick={(e) => {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            onScheduleEdit();
+                        }}>
+                        <svg className="icons icon12">
+                            <use xlinkHref="#settings" />
+                        </svg>
+                    </button>
+                )}
 
                 <span className="service__switch custom-switch-indicator"></span>
 

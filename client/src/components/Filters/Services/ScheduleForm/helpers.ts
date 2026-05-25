@@ -45,3 +45,23 @@ export const convertTimeToMs = (hours: any, minutes: any) => {
 
     return selectedTime.getTime();
 };
+
+export type Range = { start: number; end: number };
+
+// normalizeDay accepts both the legacy single-object form and the new array
+// form for a day's value and returns the ranges as an array.
+export const normalizeDay = (data: any): Range[] => {
+    if (!data) {
+        return [];
+    }
+    if (Array.isArray(data)) {
+        return data;
+    }
+    if (typeof data === 'object' && 'start' in data && 'end' in data) {
+        if (data.start === 0 && data.end === 0) {
+            return [];
+        }
+        return [{ start: data.start, end: data.end }];
+    }
+    return [];
+};

@@ -22,24 +22,35 @@ func TestWeekly_Contains(t *testing.T) {
 
 	// baseSchedule, 12:00 to 14:00.
 	baseSchedule := &Weekly{
-		days: [7]dayRange{
-			time.Friday: {start: 12 * time.Hour, end: 14 * time.Hour},
+		days: [7][]dayRange{
+			time.Friday: {{start: 12 * time.Hour, end: 14 * time.Hour}},
 		},
 		location: time.UTC,
 	}
 
 	// allDaySchedule, 00:00 to 24:00.
 	allDaySchedule := &Weekly{
-		days: [7]dayRange{
-			time.Friday: {start: 0, end: 24 * time.Hour},
+		days: [7][]dayRange{
+			time.Friday: {{start: 0, end: 24 * time.Hour}},
 		},
 		location: time.UTC,
 	}
 
 	// oneMinSchedule, 00:00 to 00:01.
 	oneMinSchedule := &Weekly{
-		days: [7]dayRange{
-			time.Friday: {start: 0, end: 1 * time.Minute},
+		days: [7][]dayRange{
+			time.Friday: {{start: 0, end: 1 * time.Minute}},
+		},
+		location: time.UTC,
+	}
+
+	// splitDaySchedule, 09:00-12:00 and 13:00-17:00.
+	splitDaySchedule := &Weekly{
+		days: [7][]dayRange{
+			time.Friday: {
+				{start: 9 * time.Hour, end: 12 * time.Hour},
+				{start: 13 * time.Hour, end: 17 * time.Hour},
+			},
 		},
 		location: time.UTC,
 	}
@@ -114,6 +125,21 @@ func TestWeekly_Contains(t *testing.T) {
 		assert:   assert.False,
 		t:        baseTime.Add(1 * time.Minute),
 		name:     "one_minute_past_end",
+	}, {
+		schedule: splitDaySchedule,
+		assert:   assert.True,
+		t:        baseTime.Add(10 * time.Hour),
+		name:     "split_day_first_range",
+	}, {
+		schedule: splitDaySchedule,
+		assert:   assert.False,
+		t:        baseTime.Add(12*time.Hour + 30*time.Minute),
+		name:     "split_day_gap",
+	}, {
+		schedule: splitDaySchedule,
+		assert:   assert.True,
+		t:        baseTime.Add(15 * time.Hour),
+		name:     "split_day_second_range",
 	}}
 
 	for _, tc := range testCases {
@@ -155,10 +181,10 @@ yaml: "bad"
 	require.NoError(t, err)
 
 	brusselsWeekly := &Weekly{
-		days: [7]dayRange{{
+		days: [7][]dayRange{time.Sunday: {{
 			start: time.Hour * 12,
 			end:   time.Hour * 14,
-		}},
+		}}},
 		location: brusseltsTZ,
 	}
 
@@ -220,10 +246,10 @@ func TestWeekly_MarshalYAML(t *testing.T) {
 	require.NoError(t, err)
 
 	brusselsWeekly := &Weekly{
-		days: [7]dayRange{time.Sunday: {
+		days: [7][]dayRange{time.Sunday: {{
 			start: time.Hour * 12,
 			end:   time.Hour * 14,
-		}},
+		}}},
 		location: brusselsTZ,
 	}
 
@@ -405,10 +431,10 @@ func TestWeekly_UnmarshalJSON(t *testing.T) {
 	require.NoError(t, err)
 
 	brusselsWeekly := &Weekly{
-		days: [7]dayRange{{
+		days: [7][]dayRange{time.Sunday: {{
 			start: time.Hour * 12,
 			end:   time.Hour * 14,
-		}},
+		}}},
 		location: brusseltsTZ,
 	}
 
@@ -470,10 +496,10 @@ func TestWeekly_MarshalJSON(t *testing.T) {
 	require.NoError(t, err)
 
 	brusselsWeekly := &Weekly{
-		days: [7]dayRange{time.Sunday: {
+		days: [7][]dayRange{time.Sunday: {{
 			start: time.Hour * 12,
 			end:   time.Hour * 14,
-		}},
+		}}},
 		location: brusselsTZ,
 	}
 

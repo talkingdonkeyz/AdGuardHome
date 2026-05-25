@@ -64,8 +64,13 @@ func initBlockedServices(ctx context.Context, l *slog.Logger) {
 // TODO(s.chzhen):  Move to a higher-level package to allow importing the client
 // package into the filtering package.
 type BlockedServices struct {
-	// Schedule is blocked services schedule for every day of the week.
+	// Schedule is the global pause schedule applied to every service in IDs
+	// that does not have an entry in Overrides.
 	Schedule *schedule.Weekly `json:"schedule" yaml:"schedule"`
+
+	// Overrides maps a service ID to its own pause schedule, replacing
+	// Schedule for that service.  Service IDs not present in IDs are ignored.
+	Overrides map[string]*schedule.Weekly `json:"overrides,omitempty" yaml:"overrides,omitempty"`
 
 	// IDs is the names of blocked services.
 	IDs []string `json:"ids" yaml:"ids"`
@@ -77,9 +82,18 @@ func (s *BlockedServices) Clone() (c *BlockedServices) {
 		return nil
 	}
 
+	var overrides map[string]*schedule.Weekly
+	if len(s.Overrides) > 0 {
+		overrides = make(map[string]*schedule.Weekly, len(s.Overrides))
+		for k, v := range s.Overrides {
+			overrides[k] = v.Clone()
+		}
+	}
+
 	return &BlockedServices{
-		Schedule: s.Schedule.Clone(),
-		IDs:      slices.Clone(s.IDs),
+		Schedule:  s.Schedule.Clone(),
+		Overrides: overrides,
+		IDs:       slices.Clone(s.IDs),
 	}
 }
 
@@ -99,6 +113,13 @@ func (s *BlockedServices) FilterUnknownIDs(ctx context.Context, logger *slog.Log
 
 		return !isKnown
 	})
+
+	for id := range s.Overrides {
+		if _, ok := serviceRules[id]; !ok {
+			logger.WarnContext(ctx, "filtered unknown service override", "id", id)
+			delete(s.Overrides, id)
+		}
+	}
 }
 
 // type check
@@ -117,6 +138,11 @@ func (s *BlockedServices) Validate() (err error) {
 			errs = append(errs, fmt.Errorf("unknown blocked-service %q", id))
 		}
 	}
+	for id := range s.Overrides {
+		if _, ok := serviceRules[id]; !ok {
+			errs = append(errs, fmt.Errorf("override for unknown blocked-service %q", id))
+		}
+	}
 
 	return errors.Join(errs...)
 }
@@ -131,9 +157,21 @@ func (d *DNSFilter) ApplyBlockedServices(setts *Settings) {
 	bsvc := d.conf.BlockedServices
 
 	// TODO(s.chzhen):  Use startTime from [dnsforward.dnsContext].
-	if !bsvc.Schedule.Contains(time.Now()) {
-		d.ApplyBlockedServicesList(setts, bsvc.IDs)
+	now := time.Now()
+
+	active := make([]string, 0, len(bsvc.IDs))
+	for _, id := range bsvc.IDs {
+		sch := bsvc.Schedule
+		if o, ok := bsvc.Overrides[id]; ok && o != nil {
+			sch = o
+		}
+
+		if !sch.Contains(now) {
+			active = append(active, id)
+		}
 	}
+
+	d.ApplyBlockedServicesList(setts, active)
 }
 
 // ApplyBlockedServicesList appends filtering rules to the settings.

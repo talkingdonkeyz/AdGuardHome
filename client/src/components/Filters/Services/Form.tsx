@@ -28,6 +28,8 @@ interface FormProps {
     onSubmit: (values: FormValues) => void;
     processing: boolean;
     processingSet: boolean;
+    overrides?: Record<string, any>;
+    onEditServiceSchedule?: (serviceId: string) => void;
 }
 
 export const Form = ({
@@ -37,6 +39,8 @@ export const Form = ({
     processing,
     processingSet,
     onSubmit,
+    overrides,
+    onEditServiceSchedule,
 }: FormProps) => {
     const { t } = useTranslation();
 
@@ -166,6 +170,12 @@ export const Form = ({
                                                     placeholder={service.name}
                                                     disabled={isServicesControlsDisabled}
                                                     icon={service.icon_svg}
+                                                    onScheduleEdit={
+                                                        onEditServiceSchedule
+                                                            ? () => onEditServiceSchedule(service.id)
+                                                            : undefined
+                                                    }
+                                                    hasOverride={!!overrides?.[service.id]}
                                                 />
                                             )}
                                         />
