@@ -630,7 +630,7 @@
   "schedule_edit": "Upraviť časový plán",
   "schedule_from": "Od",
   "schedule_invalid_select": "Čas začiatku musí byť pred časom ukončenia",
-  "schedule_modal_description": "Tento plán nahradí všetky existujúce plány na rovnaký deň v týždni. Každý deň v týždni môže mať iba jedno obdobie nečinnosti.",
+  "schedule_modal_description": "Tento plán nahradí všetky existujúce plány na rovnaký deň v týždni.",
   "schedule_modal_time_off": "Žiadne blokovanie služby:",
   "schedule_new": "Nový časový plán",
   "schedule_remove": "Odstrániť časový plán",

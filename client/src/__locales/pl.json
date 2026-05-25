@@ -630,7 +630,7 @@
   "schedule_edit": "Edytuj harmonogram",
   "schedule_from": "Od",
   "schedule_invalid_select": "Czas rozpoczęcia musi być przed czasem zakończenia",
-  "schedule_modal_description": "Ten harmonogram zastąpi wszystkie istniejące harmonogramy na ten sam dzień tygodnia. Każdy dzień tygodnia może mieć tylko jeden okres bezczynności.",
+  "schedule_modal_description": "Ten harmonogram zastąpi wszystkie istniejące harmonogramy na ten sam dzień tygodnia.",
   "schedule_modal_time_off": "Blokowanie serwisu jest wyłączone:",
   "schedule_new": "Nowy harmonogram",
   "schedule_remove": "Usuń harmonogram",

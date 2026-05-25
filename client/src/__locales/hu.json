@@ -630,7 +630,7 @@
   "schedule_edit": "Ütemezés szerkesztése",
   "schedule_from": "Ettől:",
   "schedule_invalid_select": "A kezdési időpontnak a befejezési időpont előtt kell lennie",
-  "schedule_modal_description": "Ez az ütemezés felváltja a hét ugyanazon napjára vonatkozó meglévő ütemezéseket. A hét minden napján csak egy inaktivitási időszak lehet.",
+  "schedule_modal_description": "Ez az ütemezés felváltja a hét ugyanazon napjára vonatkozó meglévő ütemezéseket.",
   "schedule_modal_time_off": "Nincs szolgáltatás blokkolás:",
   "schedule_new": "Új ütemezés",
   "schedule_remove": "Ütemezés eltávolítása",

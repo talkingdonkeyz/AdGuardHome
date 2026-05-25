@@ -630,7 +630,7 @@
   "schedule_edit": "Edit jadwal",
   "schedule_from": "Dari",
   "schedule_invalid_select": "Waktu mulai harus sebelum waktu akhir",
-  "schedule_modal_description": "Jadwal ini akan menggantikan jadwal sekarang untuk hari yang sama. Setiap hari di setiap minggu hanya boleh ada satu periode tidak aktif.",
+  "schedule_modal_description": "Jadwal ini akan menggantikan jadwal sekarang untuk hari yang sama.",
   "schedule_modal_time_off": "Tidak ada pemblokiran layanan:",
   "schedule_new": "Jadwal baru",
   "schedule_remove": "Hapus jadwal",

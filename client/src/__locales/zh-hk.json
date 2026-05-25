@@ -625,7 +625,7 @@
   "schedule_edit": "編輯排程",
   "schedule_from": "從",
   "schedule_invalid_select": "開始時間必須在結束時間之前",
-  "schedule_modal_description": "這個排程將會取代同一星期中所有現有的排程。每一天只能有一個閒置時段。",
+  "schedule_modal_description": "這個排程將會取代同一星期中所有現有的排程。",
   "schedule_modal_time_off": "沒有封鎖服務：",
   "schedule_new": "新排程",
   "schedule_remove": "移除排程",

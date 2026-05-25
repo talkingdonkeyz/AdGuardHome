@@ -630,7 +630,7 @@
   "schedule_edit": "ویرایش برنامه",
   "schedule_from": "از",
   "schedule_invalid_select": "زمان شروع باید قبل از زمان پایان باشد",
-  "schedule_modal_description": "این برنامه جایگزین برنامه‌های موجود برای همان روز هفته خواهد شد. هر روز از هفته می تواند تنها یک دوره عدم فعالیت داشته باشد.",
+  "schedule_modal_description": "این برنامه جایگزین برنامه‌های موجود برای همان روز هفته خواهد شد.",
   "schedule_modal_time_off": "بدون مسدود کردن سرویس:",
   "schedule_new": "برنامه جدید",
   "schedule_remove": "حذف برنامه",

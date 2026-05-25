@@ -630,7 +630,7 @@
   "schedule_edit": "Chỉnh sửa lịch trình",
   "schedule_from": "Từ",
   "schedule_invalid_select": "Thời gian bắt đầu phải trước thời gian kết thúc",
-  "schedule_modal_description": "Lịch trình này sẽ thay thế mọi lịch trình hiện có cho cùng một ngày trong tuần. Mỗi ngày trong tuần chỉ có thể có một khoảng thời gian không hoạt động.",
+  "schedule_modal_description": "Lịch trình này sẽ thay thế mọi lịch trình hiện có cho cùng một ngày trong tuần.",
   "schedule_modal_time_off": "Chặn dịch vụ bị vô hiệu hóa:",
   "schedule_new": "Kế hoạch mới",
   "schedule_remove": "Xóa lịch biểu",

@@ -630,7 +630,7 @@
   "schedule_edit": "Uredi raspored",
   "schedule_from": "Od",
   "schedule_invalid_select": "Vreme početka mora biti pre vremena završetka",
-  "schedule_modal_description": "Ovaj raspored će zameniti sve postojeće rasporede za isti dan u sedmici. Svaki dan u sedmici može imati samo jedan period neaktivnosti.",
+  "schedule_modal_description": "Ovaj raspored će zameniti sve postojeće rasporede za isti dan u sedmici.",
   "schedule_modal_time_off": "Nema blokiranja usluge:",
   "schedule_new": "Novi raspored",
   "schedule_remove": "Ukloni raspored",

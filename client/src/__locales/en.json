@@ -630,7 +630,7 @@
   "schedule_edit": "Edit schedule",
   "schedule_from": "From",
   "schedule_invalid_select": "Start time must be before end time",
-  "schedule_modal_description": "This schedule will replace any existing schedules for the same day of the week. Each day of the week can have only one inactivity period.",
+  "schedule_modal_description": "This schedule will replace any existing schedules for the same day of the week.",
   "schedule_modal_time_off": "No service blocking:",
   "schedule_new": "New schedule",
   "schedule_remove": "Remove schedule",

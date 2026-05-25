@@ -630,7 +630,7 @@
   "schedule_edit": "Modificare programma",
   "schedule_from": "Dal",
   "schedule_invalid_select": "L'ora di inizio deve essere precedente all'ora di fine",
-  "schedule_modal_description": "Questo pianificazione sostituirà tutti gli orari esistenti per lo stesso giorno della settimana. Ogni giorno della settimana può avere un solo periodo d'inattività.",
+  "schedule_modal_description": "Questo pianificazione sostituirà tutti gli orari esistenti per lo stesso giorno della settimana.",
   "schedule_modal_time_off": "Sospendere il blocco del servizio:",
   "schedule_new": "Nuovo programma",
   "schedule_remove": "Rimuovere programma",

@@ -630,7 +630,7 @@
   "schedule_edit": "Editar agendamento",
   "schedule_from": "De",
   "schedule_invalid_select": "O horário de início deve ser antes do horário de término",
-  "schedule_modal_description": "Este horário substituirá quaisquer horários existentes para o mesmo dia da semana. Cada dia da semana só pode ter um período de inatividade.",
+  "schedule_modal_description": "Este horário substituirá quaisquer horários existentes para o mesmo dia da semana.",
   "schedule_modal_time_off": "Sem bloqueio de serviço:",
   "schedule_new": "Novo agendamento",
   "schedule_remove": "Remover agendamento",

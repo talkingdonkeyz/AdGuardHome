@@ -630,7 +630,7 @@
   "schedule_edit": "Redigera schema",
   "schedule_from": "Från",
   "schedule_invalid_select": "Starttid måste vara före sluttid",
-  "schedule_modal_description": "Detta schema ersätter alla befintliga scheman för samma veckodag. Varje veckodag kan bara ha en inaktivitetsperiod.",
+  "schedule_modal_description": "Detta schema ersätter alla befintliga scheman för samma veckodag.",
   "schedule_modal_time_off": "Ingen blockering av tjänster:",
   "schedule_new": "Nytt schema",
   "schedule_remove": "Ta bort schema",

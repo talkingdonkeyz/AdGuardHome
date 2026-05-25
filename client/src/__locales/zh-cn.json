@@ -630,7 +630,7 @@
   "schedule_edit": "编辑时间表",
   "schedule_from": "从",
   "schedule_invalid_select": "开始时间必须在结束时间之前",
-  "schedule_modal_description": "本时间表将要替换现有同一天内所有时间表。一个星期内只可以有一段不活跃期。",
+  "schedule_modal_description": "本时间表将要替换现有同一天内所有时间表。",
   "schedule_modal_time_off": "无服务拦截：",
   "schedule_new": "新时间表",
   "schedule_remove": "移除时间表",

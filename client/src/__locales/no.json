@@ -630,7 +630,7 @@
   "schedule_edit": "Endre tidsplan",
   "schedule_from": "Fra",
   "schedule_invalid_select": "Starttid må være før sluttid",
-  "schedule_modal_description": "Denne tidsplanen vil erstatte alle eksisterende tidsplaner for samme ukedag. Hver dag i uken kan bare ha én inaktivitetsperiode.",
+  "schedule_modal_description": "Denne tidsplanen vil erstatte alle eksisterende tidsplaner for samme ukedag.",
   "schedule_modal_time_off": "Ingen tjenesteblokkering:",
   "schedule_new": "Ny tidsplan",
   "schedule_remove": "Fjern tidsplanen",

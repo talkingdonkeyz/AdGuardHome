@@ -630,7 +630,7 @@
   "schedule_edit": "スケジュールを編集する",
   "schedule_from": "開始時間",
   "schedule_invalid_select": "開始時間は終了時間より前である必要があります",
-  "schedule_modal_description": "※このスケジュールは、同じ曜日に対する既存スケジュールがある場合、すべて置き換えます。\n各曜日ごとに設定できる非アクティブ期間は一つに限ります。",
+  "schedule_modal_description": "※このスケジュールは、同じ曜日に対する既存スケジュールがある場合、すべて置き換えます。",
   "schedule_modal_time_off": "サービスブロックなし期間:",
   "schedule_new": "新スケジュールの追加",
   "schedule_remove": "スケジュールを削除する",

@@ -630,7 +630,7 @@
   "schedule_edit": "Planı düzenle",
   "schedule_from": "Başlangıç",
   "schedule_invalid_select": "Başlangıç zamanı, bitiş zamanından önce olmalıdır",
-  "schedule_modal_description": "Bu plan, haftanın aynı günü için mevcut planların yerini alır. Haftanın her gününde yalnızca bir duraklatma planı olabilir.",
+  "schedule_modal_description": "Bu plan, haftanın aynı günü için mevcut planların yerini alır.",
   "schedule_modal_time_off": "Hizmet engelleme yok:",
   "schedule_new": "Yeni plan",
   "schedule_remove": "Planı kaldır",

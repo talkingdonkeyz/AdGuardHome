@@ -630,7 +630,7 @@
   "schedule_edit": "Editare program",
   "schedule_from": "De",
   "schedule_invalid_select": "Ora de început trebuie să fie înaintea orei de sfârșit",
-  "schedule_modal_description": "Acest program va înlocui orice program existent pentru aceeași zi a săptămânii. Fiecare zi a săptămânii poate avea o singură perioadă de inactivitate.",
+  "schedule_modal_description": "Acest program va înlocui orice program existent pentru aceeași zi a săptămânii.",
   "schedule_modal_time_off": "Fără blocare a serviciului:",
   "schedule_new": "Program nou",
   "schedule_remove": "Înlăturați programul",

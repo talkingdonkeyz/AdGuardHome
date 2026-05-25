@@ -630,7 +630,7 @@
   "schedule_edit": "Modifier l'horaire",
   "schedule_from": "Du",
   "schedule_invalid_select": "Le temps du début doit précéder le temps de la fin",
-  "schedule_modal_description": "Cet horaire remplacera tout autre planning existant pour le même jour de la semaine. Chaque jour de la semaine ne peut avoir qu'une seule période d'inactivité.",
+  "schedule_modal_description": "Cet horaire remplacera tout autre planning existant pour le même jour de la semaine.",
   "schedule_modal_time_off": "Suspendre le blocage :",
   "schedule_new": "Nouvel horaire",
   "schedule_remove": "Supprimer l'horaire",

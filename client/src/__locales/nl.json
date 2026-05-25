@@ -630,7 +630,7 @@
   "schedule_edit": "Schema bewerken",
   "schedule_from": "Van",
   "schedule_invalid_select": "Begintijd moet vóór eindtijd liggen",
-  "schedule_modal_description": "Dit schema vervangt alle bestaande schema's voor dezelfde dag van de week. Elke dag van de week kan slechts één inactiviteitsperiode hebben.",
+  "schedule_modal_description": "Dit schema vervangt alle bestaande schema's voor dezelfde dag van de week.",
   "schedule_modal_time_off": "Geen serviceblokkering:",
   "schedule_new": "Nieuw schema",
   "schedule_remove": "Schema verwijderen",

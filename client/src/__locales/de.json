@@ -630,7 +630,7 @@
   "schedule_edit": "Zeitplan bearbeiten",
   "schedule_from": "Von",
   "schedule_invalid_select": "Die Startzeit muss vor der Endzeit liegen",
-  "schedule_modal_description": "Dieser Zeitplan wird alle bestehenden Zeitpläne für denselben Wochentag ersetzen. Jeder Wochentag kann nur einen Inaktivitätszeitraum haben.",
+  "schedule_modal_description": "Dieser Zeitplan wird alle bestehenden Zeitpläne für denselben Wochentag ersetzen.",
   "schedule_modal_time_off": "Keine Dienstblockierung:",
   "schedule_new": "Neuer Zeitplan",
   "schedule_remove": "Zeitplan entfernen",
