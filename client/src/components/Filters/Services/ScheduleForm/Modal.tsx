@@ -167,7 +167,7 @@ export const Modal = ({ isOpen, currentDay, schedule, onClose, onSubmit }: Modal
                                 type="button"
                                 className="btn btn-outline-success btn-sm"
                                 onClick={addRange}>
-                                + {t('schedule_add_range', { defaultValue: 'Add time range' })}
+                                + {t('schedule_add')}
                             </button>
 
                             {hasInvalidRange && <div className="schedule__error">{t('schedule_invalid_select')}</div>}
